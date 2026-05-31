@@ -2,6 +2,13 @@
 
 Middleware em `Spring Boot` para integrar `GLPI` e `Taiga` via webhooks.
 
+## Contexto do Projeto
+
+Este projeto foi desenvolvido como parte das atividades de Estágio Supervisionado do curso de Ciência da Computação da UNIJUÍ (Universidade Regional do Noroeste do Estado do Rio Grande do Sul).
+
+As atividades e o desenvolvimento do software foram realizados na empresa Mérito Engenharia de Software, sob orientação acadêmica e supervisão técnica.
+
+
 ## O que este projeto faz
 
 - Recebe eventos de chamados do GLPI em `POST /api/webhook/glpi`.
