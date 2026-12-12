@@ -1,5 +1,12 @@
 # Desk2Agile
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/logo-dark.svg">
+    <img src="docs/img/logo.svg" alt="Logotipo do Desk2Agile" width="480">
+  </picture>
+</p>
+
 Middleware em `Spring Boot` para integrar `GLPI` e `Taiga` via webhooks.
 
 ## Contexto do Projeto
